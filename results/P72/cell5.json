@@ -1,0 +1,243 @@
+{
+ "meta": {
+  "mode": "cell",
+  "idx": 5,
+  "block": "T_b",
+  "seed": 706,
+  "n_modes": 38,
+  "n_nonnull": 152,
+  "between_variance_share": 0.02989012266256215,
+  "max_mean_shift_sd": 1.4953829088427894e-14,
+  "s": 1.586546599280803
+ },
+ "W": {
+  "C2": 0.6263259610809041,
+  "CCEA": 0.6257901264230706,
+  "STACK": 0.6249976731791987,
+  "CCEA-noW": 0.6245350422187754,
+  "REF": 0.6549773623006933
+ },
+ "fold_info": {
+  "0": {
+   "STACK": {
+    "C": 0.001,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6650884767312384,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 0.001,
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6642947037204604,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 0.0,
+     "A": 4.0,
+     "V": 1.0
+    },
+    "C_edge": "interior",
+    "n_settings": 108,
+    "min_inner_loss": 0.6633283611824372,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 0.0,
+     "A": 4.0,
+     "V": 1.0
+    },
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 18,
+    "min_inner_loss": 0.6624949022470555,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 902.9909541606903
+  },
+  "1": {
+   "STACK": {
+    "C": 0.001,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.665984969076284,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 0.0001,
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6656911198486053,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 0.0,
+     "A": 0.0,
+     "V": 0.0
+    },
+    "C_edge": "interior",
+    "n_settings": 108,
+    "min_inner_loss": 0.6632826803932345,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 0.0,
+     "A": 0.0,
+     "V": 0.0
+    },
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 18,
+    "min_inner_loss": 0.6625867750093869,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 851.0383994579315
+  },
+  "2": {
+   "STACK": {
+    "C": 0.01,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6760980318991874,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 0.0001,
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6771398894356301,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 0.0,
+     "A": 4.0,
+     "V": 4.0
+    },
+    "C_edge": "lower",
+    "n_settings": 108,
+    "min_inner_loss": 0.6775341758023404,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 0.0,
+     "A": 4.0,
+     "V": 4.0
+    },
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 18,
+    "min_inner_loss": 0.6775288635652047,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 839.7753138542175
+  },
+  "3": {
+   "STACK": {
+    "C": 0.001,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6711317541865313,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 0.0001,
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6712178238592029,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-05,
+    "gam": {
+     "T_b": 1.0,
+     "A": 0.0,
+     "V": 0.0
+    },
+    "C_edge": "interior",
+    "n_settings": 108,
+    "min_inner_loss": 0.6705995367731018,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 1.0,
+     "A": 0.0,
+     "V": 0.0
+    },
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 18,
+    "min_inner_loss": 0.6703055667092745,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 836.964106798172
+  },
+  "4": {
+   "STACK": {
+    "C": 0.001,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6678602646373378,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 0.0001,
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6676748057851533,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 1.0,
+     "A": 0.0,
+     "V": 0.0
+    },
+    "C_edge": "interior",
+    "n_settings": 108,
+    "min_inner_loss": 0.6661430110626597,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 0.0001,
+    "gam": {
+     "T_b": 1.0,
+     "A": 0.0,
+     "V": 0.0
+    },
+    "gI": 1.0,
+    "C_edge": "interior",
+    "n_settings": 18,
+    "min_inner_loss": 0.6655467725815494,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 844.243326663971
+  }
+ },
+ "convergence_failures": []
+}

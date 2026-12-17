@@ -1,0 +1,19 @@
+-r requirements.txt
+# feature extraction
+torchaudio
+transformers
+peft
+faster-whisper
+opencv-python
+pillow
+soundfile
+mediapipe
+safetensors
+# tables and figures
+matplotlib
+python-pptx
+openpyxl
+pymupdf
+playwright
+threadpoolctl
+joblib
