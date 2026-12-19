@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "mode": "sham",
+  "idx": 7204
+ },
+ "W": {
+  "C2": 0.5114804440776393,
+  "CCEA": 0.5126987670578521
+ },
+ "fold_info": {
+  "0": {
+   "STACK": {
+    "C": 0.1,
+    "C_edge": "upper",
+    "n_settings": 6,
+    "min_inner_loss": 0.6854475341791563,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 1e-06,
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 6,
+    "min_inner_loss": 0.6972112222296859,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 4.0
+    },
+    "C_edge": "lower",
+    "n_settings": 108,
+    "min_inner_loss": 0.6975171618932231,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 4.0
+    },
+    "gI": 0.0,
+    "C_edge": "lower",
+    "n_settings": 18,
+    "min_inner_loss": 0.6975060079077166,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 14714.458758831024
+  },
+  "1": {
+   "STACK": {
+    "C": 0.1,
+    "C_edge": "upper",
+    "n_settings": 6,
+    "min_inner_loss": 0.6868660514252981,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 1e-06,
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 6,
+    "min_inner_loss": 0.6954922307568622,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 0.0
+    },
+    "C_edge": "lower",
+    "n_settings": 108,
+    "min_inner_loss": 0.695845836101684,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 0.0
+    },
+    "gI": 0.0,
+    "C_edge": "lower",
+    "n_settings": 18,
+    "min_inner_loss": 0.6958390187032123,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 10626.84705901146
+  },
+  "2": {
+   "STACK": {
+    "C": 0.01,
+    "C_edge": "interior",
+    "n_settings": 6,
+    "min_inner_loss": 0.6856580659657605,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 1e-06,
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 6,
+    "min_inner_loss": 0.6952910661477144,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 1.0
+    },
+    "C_edge": "lower",
+    "n_settings": 108,
+    "min_inner_loss": 0.6955421147056904,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 1.0
+    },
+    "gI": 0.0,
+    "C_edge": "lower",
+    "n_settings": 18,
+    "min_inner_loss": 0.6955319117852926,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 9340.890529870987
+  },
+  "3": {
+   "STACK": {
+    "C": 0.1,
+    "C_edge": "upper",
+    "n_settings": 6,
+    "min_inner_loss": 0.6851522374290896,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 1e-06,
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 6,
+    "min_inner_loss": 0.6914555003467623,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 0.0,
+     "V": 4.0
+    },
+    "C_edge": "lower",
+    "n_settings": 108,
+    "min_inner_loss": 0.6916404799323166,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 0.0,
+     "V": 4.0
+    },
+    "gI": 0.0,
+    "C_edge": "lower",
+    "n_settings": 18,
+    "min_inner_loss": 0.6916346334816267,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 9728.071118831635
+  },
+  "4": {
+   "STACK": {
+    "C": 0.1,
+    "C_edge": "upper",
+    "n_settings": 6,
+    "min_inner_loss": 0.6844609240127042,
+    "n_nonfinite": 0
+   },
+   "LR": {
+    "C": 1e-06,
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 6,
+    "min_inner_loss": 0.6967816770920612,
+    "n_nonfinite": 0
+   },
+   "ADAPT": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 4.0
+    },
+    "C_edge": "lower",
+    "n_settings": 108,
+    "min_inner_loss": 0.6971196862401304,
+    "n_nonfinite": 0
+   },
+   "CCEA": {
+    "C": 1e-06,
+    "gam": {
+     "T_b": 1.0,
+     "A": 4.0,
+     "V": 4.0
+    },
+    "gI": 1.0,
+    "C_edge": "lower",
+    "n_settings": 18,
+    "min_inner_loss": 0.6971087308370775,
+    "n_nonfinite": 0
+   },
+   "C_outer": 0.0001,
+   "seconds": 10373.312045812607
+  }
+ },
+ "convergence_failures": []
+}

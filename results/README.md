@@ -14,7 +14,8 @@ intervals and run settings only: no per-answer scores, no participant identifier
 | `results_P57.json` | Pairwise within-person loss | `experiments/p57_pair.py` |
 | `FUSION_BASELINES_final.json`, `DOLOS_COMPARE3.json` | Adapted published fusion methods | `experiments/fusion_baselines*.py`, `dolos_compare*.py` |
 | `P70/`, `P71/` | Signals planted in real MDPE features; answer progression | `experiments/p70_sensitivity.py`, `p71_progression.py` |
-| `P72/` | Six low-scatter planted directions. `sham7201.json` and `sham7202.json` are the shuffled-label control; it was stopped after two of 30 runs (solver convergence failure at seed 7203) and is incomplete | `experiments/p72_directions_null.py`, `p72_cell2_fallback.py` |
+| `P72/` | Six low-scatter planted directions. `sham*.json` are the shuffled-label control runs; `results_P72.json` analyses the first 18 seeds in order (see `experiments/PROTOCOL_P72_DEVIATION_2.md`) |
+| `P73/` | Question, duration, length and position alone, compared with the joint estimator |
 
 To check a number from the manuscript, open the file named here and compare it with the table. Intervals are
 participant-cluster bootstrap with 2,000 draws.

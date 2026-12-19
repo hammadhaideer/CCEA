@@ -34,4 +34,4 @@ The datasets are access-controlled and are not redistributed here. Request each 
 
 * The real-data scripts have been run only on our servers (Python 3.10, PyTorch 2.1.2, scikit-learn 1.7.2).
 * Only the demo was rerun from this repository. The simulation takes several hours on a CPU and was not rerun; level 3 was not rerun.
-* The shuffled-label control of `results/P72/` is incomplete (two of 30 runs).
+* The shuffled-label control of `results/P72/` is incomplete (18 of 30 runs in the planned order, plus six later runs reported separately).

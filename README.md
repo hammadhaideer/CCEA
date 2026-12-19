@@ -146,6 +146,7 @@ python p58_sim.py OUT_JSON          # simulation, no data needed
 | Signal planted in real features | `p70_sensitivity.py` (rules: `PROTOCOL_P70_SENSITIVITY.md`) |
 | Within-answer progression | `p71_progression.py` (rules: `PROTOCOL_P71_ANSWER_PROGRESSION.md`) |
 | Six low-scatter planted directions | `p72_directions_null.py`, `p72_cell2_fallback.py` (rules: `PROTOCOL_P72_DIRECTIONS_AND_NULL.md`, `PROTOCOL_P72_DEVIATION_1.md`) |
+| Nuisance-only control | `p73_nuisance.py` (rules: `PROTOCOL_P73_NUISANCE_ONLY.md`) |
 
 ## Environment used
 
