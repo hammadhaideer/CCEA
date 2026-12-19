@@ -35,6 +35,7 @@ With zero residual slopes CCEA equals the joint estimator, so any difference mea
 | Bag-of-Lies | 82.6 | 82.8 | +0.2 [-1.4, +2.0] |
 
 * On real recordings no gain over joint estimation is measurable; every interval includes zero.
+* On Bag-of-Lies the text specialist (86.9) and ReDA with text (85.1) score above CCEA (82.8).
 * In a controlled simulation with within-person evidence along identity directions, CCEA exceeds the joint estimator by 9 to 11 points.
 * For a signal planted in real MDPE features, CCEA gains 2.8 points along a direction with large between-person differences, but passes none of three qualifying directions with small ones.
 
@@ -145,7 +146,7 @@ python p58_sim.py OUT_JSON          # simulation, no data needed
 | Controlled simulation | `p58_sim.py`, `p58b_mech.py` |
 | Signal planted in real features | `p70_sensitivity.py` (rules: `PROTOCOL_P70_SENSITIVITY.md`) |
 | Within-answer progression | `p71_progression.py` (rules: `PROTOCOL_P71_ANSWER_PROGRESSION.md`) |
-| Six low-scatter planted directions | `p72_directions_null.py`, `p72_cell2_fallback.py` (rules: `PROTOCOL_P72_DIRECTIONS_AND_NULL.md`, `PROTOCOL_P72_DEVIATION_1.md`) |
+| Six low-scatter planted directions | `p72_directions_null.py`, `p72_cell2_fallback.py` (rules: `PROTOCOL_P72_DIRECTIONS_AND_NULL.md`, `PROTOCOL_P72_DEVIATION_1.md`, `PROTOCOL_P72_DEVIATION_2.md`) |
 | Nuisance-only control | `p73_nuisance.py` (rules: `PROTOCOL_P73_NUISANCE_ONLY.md`) |
 
 ## Environment used
