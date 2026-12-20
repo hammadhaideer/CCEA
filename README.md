@@ -3,10 +3,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="License">
-  <img src="https://img.shields.io/badge/status-manuscript%20under%20review-orange" alt="Status">
+  <img src="https://img.shields.io/badge/status-under%20review%20at%20Pattern%20Recognition-orange" alt="Status">
 </p>
 
-Official code for the manuscript *CCEA: Cross-modal Conditional Evidence Adjudication for Within-Person Multimodal Deception Detection* (under review). The repository contains the CCEA estimator, a runner for your own features, and the
+Official code for the manuscript *CCEA: Cross-modal Conditional Evidence Adjudication for Within-Person Multimodal Deception Detection* (under review at *Pattern Recognition*). The repository contains the CCEA estimator, a runner for your own features, and the
 scripts behind every number in the manuscript. It contains no data.
 
 <p align="center"><img src="assets/overview.png" width="85%" alt="CCEA architecture"></p>
@@ -163,7 +163,7 @@ The datasets have their own licences and access terms; follow them.
 
 ## Citation
 
-The manuscript is under review. A citation entry will be added here when it is available.
+The manuscript is under review at *Pattern Recognition*. A citation entry will be added here when it is available.
 
 ## License
 
