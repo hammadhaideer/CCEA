@@ -24,10 +24,12 @@ The datasets are access-controlled and are not redistributed here. Request each 
    instructions.
 2. Set the environment variables used by the scripts instead of editing them: `MDPE_TOOLS`, `MDPE_PW_FILE`,
    `CCEA_WORK`, `CCEA_PYTHON`, `SEUMLD_TOOLS`, `SEUMLD_ARCHIVE`.
-3. Participant splits are not distributed. Every evaluation script expects a table with one row per answer and a `fold`
-   column, with each participant in exactly one fold (five folds). Build it with any participant-grouped split, for
-   example `sklearn.model_selection.GroupKFold(5)`. Because our fold assignment is not published, expect numbers close to
-   but not identical with the manuscript; the intervals in `results/` show the size of that variation.
+3. Splits are not distributed. Every evaluation script expects a table with one row per answer and a `fold` column
+   (five folds). Each participant must be in exactly one fold; on DOLOS the grouping unit is the source video, and the
+   image-grouped Bag-of-Lies analysis groups by stimulus image. For participant grouping use, for example,
+   `sklearn.model_selection.GroupKFold(5)`. Because our fold assignment is not published, expect numbers close to but not
+   identical with the manuscript. The intervals in `results/` describe resampling of participants or source videos, not
+   the variation from rebuilding the folds.
 4. Run the scripts listed in the README. Log the fold assignment you used.
 
 ## Known limits

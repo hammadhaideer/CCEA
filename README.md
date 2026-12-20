@@ -23,7 +23,7 @@ CCEA keeps a cross-fitted joint logistic estimate as a fixed offset and adds a r
 2. low-rank products between pairs of modalities;
 3. within-person deviations, with a separate identity shrinkage `gamma` per modality chosen on held-out participants.
 
-With zero residual slopes CCEA equals the joint estimator, so any difference measures what the residual adds.
+With zero residual slopes CCEA ranks the answers of a fitted model exactly as the joint estimator does, so differences in W come from the residual.
 
 ## Main findings (within-person AUROC, W, in points)
 
@@ -34,14 +34,15 @@ With zero residual slopes CCEA equals the joint estimator, so any difference mea
 | SEUMLD | 63.2 | 63.4 | +0.1 [-1.0, +1.3] |
 | Bag-of-Lies | 82.6 | 82.8 | +0.2 [-1.4, +2.0] |
 
-* On real recordings no gain over joint estimation is measurable; every interval includes zero.
+* On real recordings no gain over joint estimation is measurable on the primary metric; every interval includes zero.
+  On Bag-of-Lies a secondary metric, pooled AUROC, favours CCEA by 3.6 points [1.6, 6.0].
 * On Bag-of-Lies the text specialist (86.9) and ReDA with text (85.1) score above CCEA (82.8).
 * In a controlled simulation with within-person evidence along identity directions, CCEA exceeds the joint estimator by 9 to 11 points.
 * For a signal planted in real MDPE features, CCEA gains 2.8 points along a direction with large between-person differences, but passes none of three qualifying directions with small ones.
 
 <p align="center"><img src="assets/residual_test.png" width="70%" alt="Residual test"></p>
 
-Intervals are participant-cluster bootstrap (2,000 draws). Full tables and protocols are in the manuscript.
+Intervals are cluster bootstrap (2,000 draws) over participants, or over source videos on DOLOS. Full tables and protocols are in the manuscript.
 
 ## Installation
 
@@ -65,11 +66,12 @@ an identity direction, and prints:
 ```
 score                         W    AUROC   (0-100 scale)
 joint estimation only      61.0     59.7
-stacking                   62.9     61.2
+joint + specialists        62.9     61.2
 CCEA                       69.9     69.0
 ```
 
-These are synthetic numbers, not results on deception data. Small differences between library versions are normal.
+The demo prints W over all lie-truth pairs of a person; on MDPE the manuscript restricts pairs to answers of similar
+duration. These are synthetic numbers, not results on deception data. Small differences between library versions are normal.
 
 ## Use your own data
 

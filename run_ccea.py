@@ -107,7 +107,7 @@ def main():
         ccea.CR, ccea.GT, ccea.GAV, ccea.GI = (1e-4, 1e-2), (0.0,), (0.0, 1.0), (0.0, 1.0)
     scores, _ = ccea.run(t, Harness(t))
     print("\n%-22s %8s %8s   (0-100 scale)" % ("score", "W", "AUROC"))
-    for name, label in (("C2", "joint estimation only"), ("STACK", "stacking"), ("CCEA", "CCEA")):
+    for name, label in (("C2", "joint estimation only"), ("STACK", "joint + specialists"), ("CCEA", "CCEA")):
         s = scores[name]
         print("%-22s %8.1f %8.1f" % (label, 100 * person_w(pid, y, s).mean(), 100 * roc_auc_score(y, s)))
     if a.out:
