@@ -127,8 +127,8 @@ The datasets are not included. Obtain each from its owners under its own agreeme
 1. Install `requirements-extraction.txt`.
 2. Extract features with `experiments/e1_extract.py`, `e1_visual.py` and `build_mdpe_table.py` (MDPE),
    `dolos_features.py` (DOLOS) and `bag_of_lies/bol_features.py` (Bag-of-Lies). Paths are set through environment variables
-   (`MDPE_TOOLS`, `MDPE_PW_FILE`, `CCEA_WORK`, `SEUMLD_TOOLS`, `SEUMLD_ARCHIVE`). Participant split files are not
-   distributed: create your own participant-disjoint split. Details and limits: [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+   (`MDPE_TOOLS`, `MDPE_PW_FILE`, `CCEA_WORK`, `SEUMLD_TOOLS`, `SEUMLD_ARCHIVE`). Split files are not distributed:
+   create your own participant-disjoint split (source-video-disjoint on DOLOS; the Bag-of-Lies script builds its own). Details and limits: [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
 3. Run the evaluations:
 
 ```bash
