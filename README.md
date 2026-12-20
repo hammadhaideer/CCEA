@@ -23,6 +23,8 @@ CCEA keeps a cross-fitted joint logistic estimate as a fixed offset and adds a r
 2. low-rank products between pairs of modalities;
 3. within-person deviations, with a separate identity shrinkage `gamma` per modality chosen on held-out participants.
 
+<p align="center"><img src="assets/modules.png" width="85%" alt="Cross-fitted offset and cross-modal products"></p>
+
 With zero residual slopes CCEA ranks the answers of a fitted model exactly as the joint estimator does, so differences in W come from the residual.
 
 ## Main findings (within-person AUROC, W, in points)
@@ -145,6 +147,7 @@ python p58_sim.py OUT_JSON          # simulation, no data needed
 | DOLOS | `p56_dolos_ccea.py` |
 | SEUMLD | `p63_seumld_ccea.py` |
 | Bag-of-Lies | `p59_bol.py`, `p60_bol_controls.py` |
+| Participant clustering and occlusion maps (Bag-of-Lies) | `bag_of_lies/bol_face_crops.py`, `bag_of_lies/bol_visualisations.py` |
 | Controlled simulation | `p58_sim.py`, `p58b_mech.py` |
 | Signal planted in real features | `p70_sensitivity.py` (rules: `PROTOCOL_P70_SENSITIVITY.md`) |
 | Within-answer progression | `p71_progression.py` (rules: `PROTOCOL_P71_ANSWER_PROGRESSION.md`) |

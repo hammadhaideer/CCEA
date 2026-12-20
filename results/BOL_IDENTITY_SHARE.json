@@ -1,0 +1,10 @@
+{
+ "dataset": "Bag-of-Lies",
+ "participants": 34,
+ "recordings": 315,
+ "between_participant_variance_share": {
+  "text": 0.144,
+  "voice": 0.693,
+  "face": 0.617
+ }
+}
